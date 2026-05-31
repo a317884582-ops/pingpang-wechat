@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Generated output files
+*.docx
+
+# Output directory
+artifacts/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
